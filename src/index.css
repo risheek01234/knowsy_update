@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Slackey&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Knowsy Brand Colors */
+    --knowsy-blue: 206 59% 70%;        /* #89B8DF */
+    --knowsy-yellow: 46 99% 50%;       /* #FCC902 */
+    --knowsy-red: 5 74% 74%;           /* #EE918B */
+    --knowsy-green: 163 53% 68%;       /* #84D2B8 */
+    --knowsy-purple: 305 68% 79%;      /* #E9A6E5 */
+    
+    --background: 0 0% 100%;
+    --foreground: 0 0% 0%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 206 59% 70%;            /* Blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 46 99% 50%;           /* Yellow */
+    --secondary-foreground: 0 0% 0%;
+
+    --accent: 163 53% 68%;             /* Green */
+    --accent-foreground: 0 0% 0%;
+
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+
+    --destructive: 5 74% 74%;          /* Red */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 206 59% 70%;
+
+    --radius: 1rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--knowsy-blue)), hsl(var(--knowsy-purple)));
+    --gradient-secondary: linear-gradient(135deg, hsl(var(--knowsy-yellow)), hsl(var(--knowsy-red)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--knowsy-green)), hsl(var(--knowsy-blue)));
+    
+    /* Shadows */
+    --shadow-game: 0 10px 40px -10px hsl(var(--knowsy-blue) / 0.4);
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 206 59% 70%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 46 99% 50%;
+    --secondary-foreground: 0 0% 0%;
+
+    --accent: 163 53% 68%;
+    --accent-foreground: 0 0% 0%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --destructive: 5 74% 74%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 206 59% 70%;
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+  }
+  
+  .font-body {
+    font-weight: 400;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Slackey', cursive;
+  }
+}

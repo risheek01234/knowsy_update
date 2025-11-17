@@ -1,0 +1,66 @@
+{
+  "header": {
+    "home": "Home",
+    "organizations": "For Organizations",
+    "signIn": "Sign In",
+    "logout": "Logout",
+    "playNow": "Play Now",
+    "superAdmin": "Super Admin",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "badge": "🎮 The Social Game Platform",
+    "title1": "How Well Do You",
+    "title2": "Know Your Friends?",
+    "description": "Knowsy is the multiplayer game that brings people together through fun, interactive challenges. Guess your friends' favorites, share laughs, and discover what you really know about each other!",
+    "startPlaying": "Start Playing",
+    "learnMore": "Learn More",
+    "players": "Players",
+    "pointsToWin": "Points to Win",
+    "topics": "Topics",
+    "heroImageAlt": "Friends playing Knowsy together with colorful game cards"
+  },
+  "features": {
+    "title": "Why Knowsy?",
+    "subtitle": "More than just a game - it's a platform that connects people, brands, and insights",
+    "learnAboutFriends": "Learn About Friends",
+    "learnAboutFriendsDesc": "Discover your friends' favorites and deepen connections through engaging gameplay",
+    "brandEngagement": "Brand Engagement",
+    "brandEngagementDesc": "Advertisers reach audiences through fun, contextually relevant game experiences",
+    "marketResearch": "Market Research",
+    "marketResearchDesc": "Every game generates valuable choice-modeling data about player preferences",
+    "whiteLabel": "White Label Platform",
+    "whiteLabelDesc": "Organizations can create custom-branded versions for their communities"
+  },
+  "gameOverview": {
+    "title": "How Knowsy Works",
+    "subtitle": "Simple, fun, and endlessly entertaining",
+    "players": "2-6 Players",
+    "playersDesc": "Perfect for small groups and parties",
+    "topics": "∞ Topics",
+    "topicsDesc": "Unlimited topics to keep games fresh",
+    "points": "3 Rounds",
+    "pointsDesc": "Play 3 rounds to complete the game",
+    "easySetup": "Easy Setup",
+    "easySetupDesc": "Start playing in under a minute"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about playing Knowsy",
+    "q1": "How many players can join a game?",
+    "a1": "Knowsy supports 2-6 players per game. You can play with friends online or in person using the same device.",
+    "q2": "How long does a game typically last?",
+    "a2": "A typical game lasts 15-30 minutes, depending on the number of players. The first player to reach 30 points wins!",
+    "q3": "Do I need to download anything?",
+    "a3": "No! Knowsy is a web-based game that works directly in your browser on any device. Just visit the site and start playing.",
+    "q4": "Can I play with people remotely?",
+    "a4": "Yes! Share your room code with friends and they can join from anywhere. Perfect for virtual game nights.",
+    "q5": "How does the VIP selection work?",
+    "a5": "Each round, a different player becomes the VIP. They select a topic and secretly rank their top 5 choices. Other players try to guess their preferences in the correct order."
+  },
+  "notFound": {
+    "title": "404",
+    "message": "Oops! Page not found",
+    "returnHome": "Return to Home"
+  }
+}

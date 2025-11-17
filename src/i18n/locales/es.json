@@ -1,0 +1,66 @@
+{
+  "header": {
+    "home": "Inicio",
+    "organizations": "Para Organizaciones",
+    "signIn": "Iniciar Sesión",
+    "logout": "Cerrar Sesión",
+    "playNow": "Jugar Ahora",
+    "superAdmin": "Super Admin",
+    "dashboard": "Panel"
+  },
+  "hero": {
+    "badge": "🎮 La Plataforma de Juegos Sociales",
+    "title1": "¿Qué Tan Bien",
+    "title2": "Conoces a Tus Amigos?",
+    "description": "Knowsy es el juego multijugador que une a las personas a través de desafíos divertidos e interactivos. ¡Adivina los favoritos de tus amigos, comparte risas y descubre lo que realmente sabes sobre ellos!",
+    "startPlaying": "Comenzar a Jugar",
+    "learnMore": "Saber Más",
+    "players": "Jugadores",
+    "pointsToWin": "Puntos para Ganar",
+    "topics": "Temas",
+    "heroImageAlt": "Amigos jugando Knowsy juntos con cartas de juego coloridas"
+  },
+  "features": {
+    "title": "¿Por Qué Knowsy?",
+    "subtitle": "Más que un juego: es una plataforma que conecta personas, marcas e insights",
+    "learnAboutFriends": "Conoce a Tus Amigos",
+    "learnAboutFriendsDesc": "Descubre los favoritos de tus amigos y profundiza las conexiones a través del juego",
+    "brandEngagement": "Compromiso de Marca",
+    "brandEngagementDesc": "Los anunciantes llegan a las audiencias a través de experiencias de juego divertidas y relevantes",
+    "marketResearch": "Investigación de Mercado",
+    "marketResearchDesc": "Cada juego genera datos valiosos sobre las preferencias de los jugadores",
+    "whiteLabel": "Plataforma de Marca Blanca",
+    "whiteLabelDesc": "Las organizaciones pueden crear versiones personalizadas para sus comunidades"
+  },
+  "gameOverview": {
+    "title": "Cómo Funciona Knowsy",
+    "subtitle": "Simple, divertido e infinitamente entretenido",
+    "players": "2-6 Jugadores",
+    "playersDesc": "Perfecto para grupos pequeños y fiestas",
+    "topics": "∞ Temas",
+    "topicsDesc": "Temas ilimitados para mantener los juegos frescos",
+    "points": "3 Rondas",
+    "pointsDesc": "Juega 3 rondas para completar el juego",
+    "easySetup": "Configuración Fácil",
+    "easySetupDesc": "Comienza a jugar en menos de un minuto"
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Todo lo que necesitas saber sobre jugar Knowsy",
+    "q1": "¿Cuántos jugadores pueden unirse a un juego?",
+    "a1": "Knowsy admite de 2 a 6 jugadores por juego. Puedes jugar con amigos en línea o en persona usando el mismo dispositivo.",
+    "q2": "¿Cuánto dura típicamente un juego?",
+    "a2": "Un juego típico dura de 15 a 30 minutos, dependiendo del número de jugadores. ¡El primer jugador en alcanzar 30 puntos gana!",
+    "q3": "¿Necesito descargar algo?",
+    "a3": "¡No! Knowsy es un juego basado en web que funciona directamente en tu navegador en cualquier dispositivo. Solo visita el sitio y comienza a jugar.",
+    "q4": "¿Puedo jugar con personas remotamente?",
+    "a4": "¡Sí! Comparte tu código de sala con amigos y pueden unirse desde cualquier lugar. Perfecto para noches de juegos virtuales.",
+    "q5": "¿Cómo funciona la selección VIP?",
+    "a5": "Cada ronda, un jugador diferente se convierte en VIP. Seleccionan un tema y clasifican en secreto sus 5 opciones principales. Otros jugadores intentan adivinar sus preferencias en el orden correcto."
+  },
+  "notFound": {
+    "title": "404",
+    "message": "¡Ups! Página no encontrada",
+    "returnHome": "Volver al Inicio"
+  }
+}

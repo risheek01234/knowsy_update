@@ -1,0 +1,14 @@
+project_id = "hzkcrbhgkjzkofhixxnm"
+
+[functions.ai-player-response]
+verify_jwt = false
+
+[functions.ai-player-topic-selection]
+verify_jwt = false
+
+[functions.ai-player-guess]
+verify_jwt = false
+
+[functions.ai-topic-suggestions]
+verify_jwt = true
+
